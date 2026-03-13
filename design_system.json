@@ -1,0 +1,242 @@
+{
+  "style_genome": {
+    "name": "Vintage Torn Paper Aesthetic",
+    "version": "1.0",
+    "category": "presentation_infographic",
+    "origin_style": [
+      "scrapbook_design",
+      "editorial_collage",
+      "vintage_stationery"
+    ]
+  },
+
+  "visual_dna": {
+    "aesthetic_keywords": [
+      "vintage",
+      "torn_paper",
+      "scrapbook",
+      "editorial",
+      "handcrafted",
+      "paper_collage",
+      "analog_texture",
+      "soft_pastel_infographic"
+    ],
+
+    "mood": [
+      "warm",
+      "nostalgic",
+      "handcrafted",
+      "organic",
+      "editorial"
+    ],
+
+    "complexity": "medium",
+    "density": "balanced",
+    "symmetry": "semi_symmetric"
+  },
+
+  "color_dna": {
+    "palette_type": "muted_pastel",
+    "primary_palette": [
+      "#E8D7C5",
+      "#D8C2AF",
+      "#F2E8D9"
+    ],
+    "accent_palette": [
+      "#CFA08A",
+      "#9FB29C",
+      "#7E97A8",
+      "#8A7A6C",
+      "#8D87A3"
+    ],
+    "text_palette": [
+      "#4A3F37",
+      "#7A6F66",
+      "#FFFFFF"
+    ],
+    "color_rules": {
+      "max_colors_per_layout": 5,
+      "avoid": [
+        "neon_colors",
+        "high_saturation",
+        "pure_black"
+      ]
+    }
+  },
+
+  "texture_dna": {
+    "primary_texture": {
+      "type": "paper_grain",
+      "intensity": "medium",
+      "overlay_opacity": 0.12
+    },
+
+    "secondary_texture": {
+      "type": "torn_paper_edge",
+      "edge_variation": "irregular",
+      "edge_color": "#FFFFFF"
+    },
+
+    "decorative_textures": [
+      "masking_tape",
+      "paper_clip",
+      "paper_shadow_layer"
+    ]
+  },
+
+  "typography_dna": {
+    "heading": {
+      "style": "editorial_serif",
+      "font_candidates": [
+        "Playfair Display",
+        "Libre Baskerville",
+        "Georgia"
+      ],
+      "weight": "semi_bold"
+    },
+
+    "body": {
+      "style": "classic_serif",
+      "font_candidates": [
+        "Libre Baskerville",
+        "Crimson Text",
+        "Georgia"
+      ],
+      "weight": "regular"
+    },
+
+    "scale": {
+      "display": 64,
+      "title": 36,
+      "section": 24,
+      "body": 16,
+      "caption": 12
+    },
+
+    "typography_rules": [
+      "titles_center_or_left",
+      "large_letter_spacing_for_subtitles",
+      "avoid_modern_sans_fonts"
+    ]
+  },
+
+  "layout_dna": {
+    "grid": {
+      "columns": 12,
+      "margin": 60,
+      "gutter": 24
+    },
+
+    "spacing_scale": [
+      8,
+      16,
+      24,
+      32,
+      48,
+      64
+    ],
+
+    "layout_patterns": [
+      "hero_slide",
+      "card_grid",
+      "process_flow",
+      "circular_infographic",
+      "option_comparison"
+    ]
+  },
+
+  "component_dna": {
+
+    "torn_paper_card": {
+      "shape": "rectangle",
+      "edge": "torn_bottom",
+      "background": "accent_color",
+      "padding": 24,
+      "shadow": "soft_paper_shadow"
+    },
+
+    "infographic_strip": {
+      "orientation": "vertical",
+      "top_shape": "rolled_paper",
+      "elements": [
+        "icon",
+        "title",
+        "description"
+      ]
+    },
+
+    "banner_option": {
+      "orientation": "horizontal",
+      "edge": "torn",
+      "structure": [
+        "icon",
+        "label",
+        "text"
+      ]
+    },
+
+    "circular_process": {
+      "segments": 4,
+      "center_node": true,
+      "icons": true
+    }
+  },
+
+  "icon_dna": {
+    "style": "minimal_outline",
+    "stroke_width": 2,
+    "sizes": [
+      24,
+      32,
+      48
+    ],
+    "color_mode": "monochrome"
+  },
+
+  "decoration_dna": {
+    "elements": [
+      "masking_tape",
+      "paper_clips",
+      "paper_layers"
+    ],
+
+    "rules": [
+      "use_decorations_sparingly",
+      "place_decorations_on_edges",
+      "simulate_physical_collage"
+    ]
+  },
+
+  "generation_rules": {
+
+    "must_include": [
+      "paper_texture_background",
+      "torn_edges",
+      "serif_typography",
+      "muted_pastel_colors"
+    ],
+
+    "composition_rules": [
+      "balance_cards_and_whitespace",
+      "use_soft_drop_shadows",
+      "prefer_centered_infographics"
+    ],
+
+    "avoid": [
+      "flat_modern_ui",
+      "neon_colors",
+      "glassmorphism",
+      "dark_mode_backgrounds"
+    ]
+  },
+
+  "prompt_templates": {
+
+    "ai_image_prompt": "vintage torn paper infographic layout, pastel colors, textured paper background, scrapbook collage style, torn paper edges, editorial serif typography",
+
+    "ai_slide_prompt": "presentation slide designed like vintage scrapbook, torn paper cards, muted pastel infographic blocks, paper texture background",
+
+    "ai_ui_prompt": "interface styled like handmade paper collage with torn paper sections and serif typography"
+  }
+
+}
